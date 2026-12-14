@@ -42,7 +42,7 @@
     "@octokit/plugin-paginate-rest": "16.0.0",
     "@octokit/plugin-rest-endpoint-methods": "18.0.0",
     "glob": "15.0.2",
-    "lru-cache": "11.5.4"
+    "lru-cache": "11.6.0"
   },
   "devDependencies": {
     "@actions/io": "3.0.2",
